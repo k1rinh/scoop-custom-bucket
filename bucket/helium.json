@@ -1,17 +1,17 @@
 {
-    "version": "0.22.6.1",
+    "version": "0.22.7.1",
     "description": "Another Chromium-based web browser.",
     "homepage": "https://helium.computer/",
     "license": "GPL-3.0, BSD-3-Clause",
     "notes": "Only the installer is provided, please install it manually from $dir.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/imputnet/helium-windows/releases/download/0.22.6.1/helium_0.22.6.1_x64-installer.exe",
-            "hash": "879ad4163f17007221255276ef28251357bc9474dc1ce251224f5e8a3fffbb68"
+            "url": "https://github.com/imputnet/helium-windows/releases/download/0.22.7.1/helium_0.22.7.1_x64-installer.exe",
+            "hash": "c82488ded40be91b66672d72882085586253a2485da1d02abb08ee7bda556cec"
         },
         "arm64": {
-            "url": "https://github.com/imputnet/helium-windows/releases/download/0.22.6.1/helium_0.22.6.1_arm64-installer.exe",
-            "hash": "d719da40e71e2a57d2b90af061c8f41035ce17f3674dcd14ce65ff81e140a98e"
+            "url": "https://github.com/imputnet/helium-windows/releases/download/0.22.7.1/helium_0.22.7.1_arm64-installer.exe",
+            "hash": "edf7a60a2c166d037558886f51d79686b414ec8a60fe3fb1afe739aa3fd84687"
         }
     },
     "checkver": {
